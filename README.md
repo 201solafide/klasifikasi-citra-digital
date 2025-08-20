@@ -18,10 +18,12 @@ Kami mengadopsi dan mengimplementasikan arsitektur MobileNetV2 untuk klasifikasi
 
 #### Arsitektur MobileNetV2:
 ![Alt text](images/arsitekturMobileNetV2.jpeg)
+
 Figure 1. Diagram ini menunjukkan arsitektur MobileNetV2 yang digunakan dalam penelitian. Model ini terdiri dari lapisan konvolusi mendalam (depthwise) dan titik (pointwise) yang terhubung secara sekuensial. Arsitektur ini memungkinkan model untuk mencapai akurasi tinggi dengan jumlah parameter yang jauh lebih sedikit, sehingga efisien untuk digunakan.
 
 #### Implementasi Penelitin:
 ![Alt text](images/implementasiModel.jpg)
+
 Figure 2. Implementasi model dikembangkan menggunakan Deep Learning Frameworks dan dilatih selama 10 epoch dengan dataset yang dibagi menjadi 70% untuk data latih, 20% validasi dan 10% untuk pengujian.
 1. Pengumpulan Data: Mengumpulkan 400 gambar untuk setiap jenis motor (bebek, sport, matic, trail) dari lingkungan parkiran ITERA.
 2. Preprocessing Data: Melakukan normalisasi, resizing, dan augmentasi data untuk meningkatkan variasi dataset dan mencegah overfitting.
@@ -31,6 +33,7 @@ Figure 2. Implementasi model dikembangkan menggunakan Deep Learning Frameworks d
 
 ## Visualisasi Hasil:
 ![Alt text](images/akurasi_loss_train.png)
+
 Figure 3. Gambar di atas menunjukkan contoh hasil klasifikasi model. Model berhasil mengidentifikasi jenis motor yang berbeda dengan akurasi yang tinggi, seperti yang terlihat dari label yang sesuai pada setiap gambar. Visualisasi ini membuktikan kemampuan model dalam mengenali objek secara visual.
 
 ## Kesimpulan
